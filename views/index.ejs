@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<div class="w-full min-h-screen bg-zinc-900 flex justify-center items-center">
+    
+    <div class="w-full max-w-md bg-zinc-800 px-10 py-10 rounded-xl shadow-xl">
+        <h1 class="text-3xl text-white mb-5 tracking-tight text-center">Create User</h1>
+        <hr class="mb-5 border-zinc-300 my-5"/>
+        <form action="/create" method="post" class="flex flex-col gap-3">
+            <input 
+                type="text" 
+                placeholder="Enter your name" 
+                name="name"
+                class="p-3 rounded w-full bg-zinc-700 text-white outline-none"
+            />
+
+            <input 
+                type="email" 
+                placeholder="Enter your email" 
+                name="email"
+                class="p-3 rounded w-full bg-zinc-700 text-white outline-none"
+            />
+
+            <input 
+                type="text" 
+                placeholder="Enter your imageURL"
+                name="image"
+                class="p-3 rounded w-full bg-zinc-700 text-white outline-none"
+            />
+
+            <input 
+                type="submit" 
+                value="Create User" 
+                class="bg-blue-500 p-3 w-full text-white rounded cursor-pointer"
+            />
+        </form>
+        <a class="bg-green-500 p-3 w-full text-white rounded text-center block mt-4" href="/read">Read</a>
+    </div>
+</div>
+</body>
+</html>
